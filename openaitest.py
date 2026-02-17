@@ -1,11 +1,13 @@
 """
-Fixed OpenAI code - Python 3.12
+Secure OpenAI code - Python 3.12
 Compatible with openai v1+
 """
 
+import os
 from openai import OpenAI
 
-client = OpenAI(api_key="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")
+# API key environment variable se aayegi
+client = OpenAI(api_key=os.getenv("OPENAI_API_KEY"))
 
 
 def generate_resignation_email():
